@@ -12,6 +12,10 @@ Welcome to the ankhmantisconnector wiki!
 
 [Comment faire un plugin VS 2005 2012](http://www.viva64.com/en/b/0174/)
 
+## VS2008
+
+[SDK pour VS2008](http://www.microsoft.com/en-us/download/details.aspx?id=21827)
+
 ## AnhkSVN
 [Point d'extension du plugin AnhkSVNpour VS](https://ankhsvn.open.collab.net/wiki/Extensions)
 
