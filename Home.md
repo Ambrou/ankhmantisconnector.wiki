@@ -14,6 +14,8 @@ Welcome to the ankhmantisconnector wiki!
 
 ## VS2008
 
+[SP1](https://www.microsoft.com/fr-fr/download/details.aspx?id=10986)
+
 [SDK pour VS2008](http://www.microsoft.com/en-us/download/details.aspx?id=21827)
 
 ## AnhkSVN
