@@ -1,0 +1,23 @@
+Welcome to the ankhmantisconnector wiki!
+
+# Some links!
+
+## VS2005
+
+[SDK pour VS2005](http://sdrv.ms/Z9bDEL)
+
+[point d'entrée MSDN pour plugin VS2005](https://msdn.microsoft.com/en-us/library/bb166439(v=vs.80).aspx)
+
+[plugin pour compter des lignes pour VS2005](http://www.codeproject.com/Articles/13956/Line-Counter-Writing-a-Visual-Studio-Add)
+
+[Comment faire un plugin VS 2005 2012](http://www.viva64.com/en/b/0174/)
+
+## AnhkSVN
+[Point d'extension du plugin AnhkSVNpour VS](https://ankhsvn.open.collab.net/wiki/Extensions)
+
+[Code source de AnhkSVN](https://ctf.open.collab.net/sf/scm/do/listRepositories/projects.ankhsvn/scm?_sortby=repositoryList)
+
+[une vidéo qui montre le plugin avec TeamForge](https://www.open.collab.net/nonav/community/desktops/wbt7/VisualStudio_Desktop_WhatsNew.htm?_=d)
+
+## Mantis
+[Connection à Mantis via WS machin chouette](http://www.optimatek.com/2012/06/mantisbt-par-soap/)
