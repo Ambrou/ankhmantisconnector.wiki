@@ -27,3 +27,9 @@ Welcome to the ankhmantisconnector wiki!
 
 ## Mantis
 [Connection à Mantis via WS machin chouette](http://www.optimatek.com/2012/06/mantisbt-par-soap/)
+
+# Intégration du plugin
+
+## VS2008
+C:\Program Files\Microsoft Visual Studio 2008 SDK\VisualStudioIntegration\Tools\bin\RegPkg.exe /root:Software\Microsoft\VisualStudio\9.0 "/pkgdeffile:obj\Debug\AnkhMantisConnector.pkgdef" "D:\Ambroise\Développement\ankhmantisconnector\ankhmantisconnector\AnkhMantisConnector\bin\Debug\AnkhMantisConnector.dll" 
+C:\Program Files\Microsoft Visual Studio 2008 SDK\VisualStudioIntegration\Tools\bin\RegPkg.exe /root:Software\Microsoft\VisualStudio\9.0 /ranu /codebase "D:\Ambroise\Développement\ankhmantisconnector\ankhmantisconnector\AnkhMantisConnector\bin\Debug\AnkhMantisConnector.dll" 
